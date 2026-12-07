@@ -1,0 +1,2 @@
+Model,MSE,RMSE,MAE,R2_test,R2_train
+Linear Regression (cơ sở),3.2615,1.806,0.4549,0.7693,0.7182
