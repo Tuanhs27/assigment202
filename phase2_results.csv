@@ -1,0 +1,5 @@
+Model,MSE,RMSE,MAE,R2_test,R2_train,Best_Params
+Linear Regression (cơ sở),3.2615,1.806,0.4549,0.7693,0.7182,Default
+KNN (Tuned),5.4603,2.3367,1.3591,0.6137,1.0,"{'model__n_neighbors': 15, 'model__p': 2, 'model__weights': 'distance'}"
+Decision Tree (Tuned),6.286,2.5072,1.5924,0.5553,0.5396,"{'model__max_depth': 5, 'model__min_samples_leaf': 5, 'model__min_samples_split': 2}"
+Random Forest (Tuned),4.7005,2.1681,1.1341,0.6675,0.8567,"{'model__max_depth': None, 'model__min_samples_leaf': 2, 'model__min_samples_split': 5, 'model__n_estimators': 200}"
