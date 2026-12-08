@@ -1,3 +1,4 @@
+import os
 import sys
 from pathlib import Path
 import numpy as np
@@ -125,3 +126,8 @@ pd.DataFrame([{"Model": "Linear Regression (cơ sở)", "MSE": mse,
 pd.DataFrame([{"Model": "Linear Regression (cơ sở)", "MSE": mse, "RMSE": rmse,
                "MAE": mae, "R2_test": r2, "R2_train": r2_train}]).round(4).to_csv(
     "baseline_results.csv", index=False)
+
+import joblib
+os.makedirs("models", exist_ok=True)
+joblib.dump({"model": lr, "scaler": scaler, "columns": list(X.columns)},
+            "models/baseline_phase1.pkl")
