@@ -92,6 +92,7 @@ r2   = r2_score(y_test, y_pred)
 r2_train = r2_score(y_train, y_pred_train)
 
 # 1. Thực tế vs dự đoán
+
 plt.figure(figsize=(6, 6))
 plt.scatter(y_test, y_pred, alpha=0.4)
 lims = [min(y_test.min(), y_pred.min()), max(y_test.max(), y_pred.max())]
